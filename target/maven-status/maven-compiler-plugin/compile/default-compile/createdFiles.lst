@@ -1,0 +1,4 @@
+com\example\tpkeycloak\controller\TestController.class
+com\example\tpkeycloak\security\JwtConverter.class
+com\example\tpkeycloak\TpKeycloakApplication.class
+com\example\tpkeycloak\security\SecurityConfig.class
